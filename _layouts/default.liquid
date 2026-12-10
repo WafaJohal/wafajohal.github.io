@@ -21,7 +21,7 @@
     {% include header.liquid %}
 
     <!-- Content -->
-    <div class="container mt-5" role="main">
+    <main class="container mt-5" id="main-content">
       {% if page.toc and page.toc.sidebar %}
         {% if page.toc.sidebar == 'right' %}
           <div class="row">
@@ -45,7 +45,7 @@
       {% else %}
         {{ content }}
       {% endif %}
-    </div>
+    </main>
 
     <!-- Footer -->
     {% include footer.liquid %}
@@ -62,7 +62,9 @@
     {% include scripts/vega.liquid %}
     {% include scripts/tikzjax.liquid %}
     {% include scripts/misc.liquid %}
-    {% include scripts/badges.liquid %}
+    {% if page.url contains '/publications' or page.related_publications %}
+      {% include scripts/badges.liquid %}
+    {% endif %}
     {% include scripts/mathjax.liquid %}
     {% include scripts/pseudocode.liquid %}
     {% include scripts/analytics.liquid %}

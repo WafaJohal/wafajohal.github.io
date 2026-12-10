@@ -12,6 +12,7 @@ layout: default
             target="_blank"
             rel="noopener noreferrer"
             class="float-right"
+            aria-label="Download CV as PDF"
             ><i class="fa-solid fa-file-pdf"></i
           ></a>
         {% endif %}
@@ -22,6 +23,7 @@ layout: default
     </header>
 
     <article>
+      {{ content }}
       <div class="cv">
         {% for entry in site.data.cv %}
           <a class="anchor" id="{{ entry.title }}"></a>
@@ -58,6 +60,7 @@ layout: default
             target="_blank"
             rel="noopener noreferrer"
             class="float-right"
+            aria-label="Download CV as PDF"
             ><i class="fa-solid fa-file-pdf"></i
           ></a>
         {% endif %}
