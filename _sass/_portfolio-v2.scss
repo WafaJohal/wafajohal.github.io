@@ -436,8 +436,20 @@ footer {
             background: transparent !important;
             text-decoration: none;
           }
+
+          // Award label: the one button that is always in the accent colour
+          &.award {
+            color: var(--pv2-accent) !important;
+            border-color: var(--pv2-accent) !important;
+          }
         }
 
+      }
+
+      .award.hidden {
+        p { margin: 0; padding: 10px 14px; font-size: var(--pv2-fs-sm); }
+        p:empty { display: none; }
+        p p { padding: 0; }
       }
 
       // BibTeX / Abstract / Video toggle blocks
