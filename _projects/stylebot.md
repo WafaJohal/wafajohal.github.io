@@ -27,5 +27,6 @@ Research Perspectives: We will be continuing research in this area working withi
 (starting in January 2018) on synchrony and how alignment can keep learners engaged in a collaborative task with a
 robot.
 
-{{< youtube YH4ywpgM1OU >}}
-{{< youtube Xg49gsWKMLY >}}
+<div class="pv2-video"><iframe src="https://www.youtube-nocookie.com/embed/YH4ywpgM1OU" title="Project video on YouTube" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+
+<div class="pv2-video"><iframe src="https://www.youtube-nocookie.com/embed/Xg49gsWKMLY" title="Project video on YouTube" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>

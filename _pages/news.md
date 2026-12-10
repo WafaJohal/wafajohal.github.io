@@ -1,6 +1,7 @@
 ---
 layout: page
-title: news
+title: News
+description: Announcements, awards, accepted papers and openings.
 permalink: /news/
 ---
 

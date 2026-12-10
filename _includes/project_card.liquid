@@ -1,0 +1,31 @@
+{% comment %} Project card. Shows the thumbnail only when the image file exists in the repo. {% endcomment %}
+{% assign project_img = null %}
+{% if project.img %}
+  {% assign project_img_path = project.img | prepend: '/' %}
+  {% assign project_img_file = site.static_files | where: 'path', project_img_path | first %}
+  {% if project_img_file %}
+    {% assign project_img = project.img %}
+  {% endif %}
+{% endif %}
+<a
+  class="pv2-project-card{% unless project_img %} no-thumb{% endunless %}"
+  href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}"
+>
+  {% if project_img %}
+    {% assign project_img_base = project_img | remove: '.jpg' | remove: '.jpeg' | remove: '.png' | remove: '.gif' %}
+    <picture>
+      {% if site.imagemagick.enabled %}
+        <source srcset="{{ project_img_base | relative_url }}-480.webp" type="image/webp">
+      {% endif %}
+      <img src="{{ project_img | relative_url }}" alt="" width="480" height="270" loading="lazy">
+    </picture>
+  {% endif %}
+  <div class="pv2-project-card-body">
+    <h3>{{ project.title }}</h3>
+    {% if project.description %}
+      <p>{{ project.description }}</p>
+    {% elsif project.excerpt %}
+      <p>{{ project.excerpt }}</p>
+    {% endif %}
+  </div>
+</a>

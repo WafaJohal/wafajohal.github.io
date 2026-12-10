@@ -15,10 +15,12 @@ nav_order: 1
      Set html={URL} for the DOI link.
      Set keywords={hri, lfd, haptics} for topic tags. -->
 
+<div class="publications">
+
 {% bibliography %}
 
-<p style="margin-top: 32px; font-size: 13px; color: var(--pv2-muted);">
+</div>
+
+<p class="pv2-note">
   For earlier publications see <a href="https://dblp.org/pid/144/5582.html" target="_blank" rel="noopener noreferrer">DBLP</a> or <a href="https://scholar.google.com/citations?user=ZbWcKUoAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>.
 </p>
-
-</div>

@@ -4,7 +4,7 @@ layout: page
 description: "EU MSCA ITN ETN — exploring virtual agents in educational contexts with 3 PhD students. CHILI EPFL, 759k CHF."
 category: past
 date: "2018-01-01"
-img: assets/img/12.jpg
+img: assets/img/projects/thumbnails/animatas.png
 related_publications: false
 ---
 

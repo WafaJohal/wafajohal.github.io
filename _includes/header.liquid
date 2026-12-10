@@ -1,10 +1,25 @@
 <header>
+  <a class="pv2-skip-link" href="#main-content">Skip to content</a>
   <!-- Nav Bar -->
-  <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
+  <nav
+    id="navbar"
+    class="navbar navbar-light navbar-expand-md {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}"
+    aria-label="Main"
+  >
     <div class="container">
-      <!-- CHRI Lab logo -->
+      <!-- CHRI Lab logo and site owner -->
       <a class="navbar-brand" href="{{ '/' | relative_url }}">
-        <img src="{{ '/assets/img/chri-logo.png' | relative_url }}" alt="CHRI Lab" class="pv2-nav-logo" />
+        <img
+          src="{{ '/assets/img/chri-logo-96.png' | relative_url }}"
+          alt=""
+          width="36"
+          height="36"
+          class="pv2-nav-logo"
+        >
+        <span class="pv2-nav-name">
+          {{- site.first_name }}
+          {{ site.last_name -}}
+        </span>
       </a>
 
       <!-- Mobile toggle -->
@@ -24,23 +39,113 @@
 
       <div class="collapse navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
-
           <li class="nav-item">
-            <a class="nav-link {% if page.url contains '/publications' %}active{% endif %}" href="{{ '/publications/' | relative_url }}">Publications</a>
+            <a
+              class="nav-link {% if page.url contains '/publications' %}active{% endif %}"
+              href="{{ '/publications/' | relative_url }}"
+              {% if page.url contains '/publications' %}
+                aria-current="page"
+              {% endif %}
+              >Publications</a
+            >
           </li>
 
           <li class="nav-item">
-            <a class="nav-link {% if page.url contains '/projects' %}active{% endif %}" href="{{ '/projects/' | relative_url }}">Projects</a>
+            <a
+              class="nav-link {% if page.url contains '/projects' %}active{% endif %}"
+              href="{{ '/projects/' | relative_url }}"
+              {% if page.url == '/projects/' %}
+                aria-current="page"
+              {% endif %}
+              >Projects</a
+            >
           </li>
 
           <li class="nav-item">
-            <a class="nav-link {% if page.url contains '/teaching' %}active{% endif %}" href="{{ '/teaching/' | relative_url }}">Teaching</a>
+            <a
+              class="nav-link {% if page.url contains '/teaching' %}active{% endif %}"
+              href="{{ '/teaching/' | relative_url }}"
+              {% if page.url contains '/teaching' %}
+                aria-current="page"
+              {% endif %}
+              >Teaching</a
+            >
           </li>
 
           <li class="nav-item">
-            <a class="nav-link {% if page.url contains '/cv' %}active{% endif %}" href="{{ '/cv/' | relative_url }}">About</a>
+            <a
+              class="nav-link {% if page.url contains '/news' %}active{% endif %}"
+              href="{{ '/news/' | relative_url }}"
+              {% if page.url == '/news/' %}
+                aria-current="page"
+              {% endif %}
+              >News</a
+            >
           </li>
 
+          <li class="nav-item">
+            <a
+              class="nav-link {% if page.url contains '/cv' %}active{% endif %}"
+              href="{{ '/cv/' | relative_url }}"
+              {% if page.url contains '/cv' %}
+                aria-current="page"
+              {% endif %}
+              >About</a
+            >
+          </li>
+
+          {% if site.enable_darkmode %}
+            <!-- Toggle theme mode -->
+            <li class="toggle-container">
+              <button id="light-toggle" title="Change theme" aria-label="Change colour theme">
+                <svg
+                  id="light-toggle-system"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <circle cx="12" cy="12" r="9"></circle><path d="M12 3v18"></path><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"></path>
+                </svg>
+                <svg
+                  id="light-toggle-dark"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"></path>
+                </svg>
+                <svg
+                  id="light-toggle-light"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <circle cx="12" cy="12" r="4" fill="currentColor"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+                </svg>
+              </button>
+            </li>
+          {% endif %}
         </ul>
       </div>
     </div>

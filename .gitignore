@@ -2,3 +2,6 @@ _site/
 node_modules/
 Gemfile.lock
 package-lock.json
+.design-audit/
+vendor/
+.bundle/

@@ -2,7 +2,7 @@
 title: CoWriter and iReCheck
 description: A Robotic Handwriting Social Companion
 layout: page
-img: assets/img/projects/thumbnails/cowriter.png
+img: assets/img/projects/thumbnails/cowriter.jpg
 related_publications: true
 category: past
 collection: portfolio
