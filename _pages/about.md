@@ -25,16 +25,20 @@ prospective: >
 
 # Contact and profile links shown under the bio
 bio_links:
+  - label: CHRI Lab
+    url: https://chri-lab.github.io
   - label: Email
     url: mailto:wafa.johal@unimelb.edu.au
   - label: Google Scholar
-    url: https://scholar.google.com/citations?user=ZbWcKUoAAAAJ
+    url: https://scholar.google.com/citations?user=GR9bAl0AAAAJ
   - label: DBLP
     url: https://dblp.org/pid/144/5582.html
   - label: GitHub
     url: https://github.com/wafajohal
 ---
 
-I design robot systems that are **useful and accepted** in the real world — in classrooms, clinics, and collaborative workspaces. My research spans social signal sensing, affective reasoning, and natural expressivity in embodied agents.
+I lead the [Collaborative Human-Robot Interaction (CHRI) Lab](https://chri-lab.github.io) at the University of Melbourne, where we study how people and robots can work, learn and make decisions together.
 
-My latest work focuses on **robots that learn from human demonstration** and **mixed-reality interfaces** for intuitive human-robot interaction. Previously at [EPFL](https://www.epfl.ch). PhD from [Université Grenoble-Alpes](https://www.univ-grenoble-alpes.fr/).
+My research designs and evaluates robots and embodied AI agents that people can **teach, steer and trust**. Current work covers robot learning from human demonstration, shared control and teleoperation, how robots should communicate failure, risk and uncertainty, and mixed-reality and haptic interfaces for skill training.
+
+I am an ARC Future Fellow, working on how to balance autonomy and human control in interactive agents, and I was General Co-Chair of HRI 2025. Before Melbourne I was a Lecturer at [UNSW Sydney](https://www.unsw.edu.au/) and a researcher at [EPFL](https://www.epfl.ch), where I worked on robots for education. I hold a PhD from [Université Grenoble-Alpes](https://www.univ-grenoble-alpes.fr/).
