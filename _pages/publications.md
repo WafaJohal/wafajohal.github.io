@@ -22,5 +22,5 @@ nav_order: 1
 </div>
 
 <p class="pv2-note">
-  For earlier publications see <a href="https://dblp.org/pid/144/5582.html" target="_blank" rel="noopener noreferrer">DBLP</a> or <a href="https://scholar.google.com/citations?user=ZbWcKUoAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>.
+  For earlier publications see <a href="https://dblp.org/pid/144/5582.html" target="_blank" rel="noopener noreferrer">DBLP</a> or <a href="https://scholar.google.com/citations?user=GR9bAl0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>.
 </p>
