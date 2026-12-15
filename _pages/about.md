@@ -21,7 +21,7 @@ social: true        # show social icons
 
 # Shown as a callout under the bio
 prospective: >
-  If you are interested in working with me as a PhD student, postdoc, or research intern, please reach out by [email](mailto:wafa.johal@unimelb.edu.au) with a brief description of your background and interests.
+  **Please don't email me about positions.** If you would like to join as a PhD student, postdoc or research intern, fill in the expression-of-interest form on the [CHRI Lab Join page](https://chri-lab.github.io/join/).
 
 # Contact and profile links shown under the bio
 bio_links:
@@ -37,8 +37,8 @@ bio_links:
     url: https://github.com/wafajohal
 ---
 
-I lead the [Collaborative Human-Robot Interaction (CHRI) Lab](https://chri-lab.github.io) at the University of Melbourne, where we study how people and robots can work, learn and make decisions together.
+I lead the [Collaborative Human-Robot Interaction (CHRI) Lab](https://chri-lab.github.io), where we design robots and embodied AI agents that are **useful and accepted** in the real world: in classrooms, clinics and shared workspaces.
 
-My research designs and evaluates robots and embodied AI agents that people can **teach, steer and trust**. Current work covers robot learning from human demonstration, shared control and teleoperation, how robots should communicate failure, risk and uncertainty, and mixed-reality and haptic interfaces for skill training.
+Our work asks how people can **teach, steer and trust** the robots they work with. Current projects cover robot learning from human demonstration, shared control, how robots should communicate failure, risk and uncertainty, and mixed-reality and haptic interfaces for skill training. This builds on my earlier research on social signal sensing, affective reasoning and natural expressivity in embodied agents.
 
-I am an ARC Future Fellow, working on how to balance autonomy and human control in interactive agents, and I was General Co-Chair of HRI 2025. Before Melbourne I was a Lecturer at [UNSW Sydney](https://www.unsw.edu.au/) and a researcher at [EPFL](https://www.epfl.ch), where I worked on robots for education. I hold a PhD from [Université Grenoble-Alpes](https://www.univ-grenoble-alpes.fr/).
+I am an ARC Future Fellow and was General Co-Chair of HRI 2025. Before Melbourne, I was a Lecturer at [UNSW Sydney](https://www.unsw.edu.au/) and a postdoctoral researcher at [EPFL](https://www.epfl.ch), where I worked on robots for education. I hold a PhD from [Université Grenoble-Alpes](https://www.univ-grenoble-alpes.fr/).
