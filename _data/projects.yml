@@ -1,16 +1,27 @@
-# Research projects — displayed on homepage
-- name: Learning from Demonstration
-  desc: Robots that acquire tasks through human-guided demonstrations and interactive feedback.
-  url:
+# Research themes. Shown as "Research Areas" on the homepage and used to
+# group current projects on /projects/. `projects` lists _projects/ file
+# names (without .md); a current project not listed here appears under
+# "Other current projects".
+- slug: controllable-autonomy
+  name: Controllable Autonomy
+  desc: Robots and agents whose autonomy stays steerable, interruptible and aligned with what people want, from shared-control teleoperation to autonomy that adapts to the user.
+  url: /projects/#controllable-autonomy
+  projects: [future-fellowship, adaptive-autonomy, teleop]
 
-- name: Social Robotics & Gesture
-  desc: Natural expressivity and culturally-aware communication for embodied agents.
-  url:
+- slug: learning-from-demonstration
+  name: Learning from Demonstration
+  desc: Robots that people without programming expertise can teach by showing, with interfaces and quality measures that make each demonstration count.
+  url: /projects/#learning-from-demonstration
+  projects: [hurl, robotic-trainers]
 
-- name: Robots in Education
-  desc: Tangible and haptic robot interfaces designed for learning environments.
-  url:
+- slug: human-robot-collaboration
+  name: Human-Robot Collaboration
+  desc: How people and robots coordinate in shared physical and cognitive tasks, and how robots should communicate intent, uncertainty and failure.
+  url: /projects/#human-robot-collaboration
+  projects: [hrc, robotvis, industry40-work]
 
-- name: Mixed Reality HRI
-  desc: AR/VR interfaces for intuitive, co-located human-robot collaboration.
-  url:
+- slug: human-ai-interaction
+  name: Human-Agent & Human-AI Interaction
+  desc: How people learn, work and decide alongside AI agents and social robots, including trust, risk communication and AI in education and the workplace.
+  url: /projects/#human-ai-interaction
+  projects: [qwida, ai-learn, r4l, a3-advisor]
