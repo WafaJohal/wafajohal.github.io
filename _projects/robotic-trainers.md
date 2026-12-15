@@ -4,7 +4,7 @@ layout: page
 description: "ARC Discovery Project — robotic tools that act as adaptive trainers to accelerate human skill acquisition using multimodal feedback and AI-based adaptation. Co-PI, DP260101082."
 category: current
 date: "2026-01-04"
-img: assets/img/12.jpg
+img: assets/img/projects/thumbnails/robotic-trainers.jpg
 related_publications: false
 ---
 
