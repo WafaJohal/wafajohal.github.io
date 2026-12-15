@@ -4,7 +4,7 @@ layout: page
 description: "ARC Future Fellowship — frameworks for designing AI-driven social agents that balance autonomy with user control across education, aged care, and remote collaboration. Lead PI, FT250100459."
 category: current
 date: "2026-01-02"
-img: assets/img/12.jpg
+img: assets/img/projects/thumbnails/future-fellowship.jpg
 related_publications: false
 ---
 
